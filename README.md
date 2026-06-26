@@ -1,3 +1,5 @@
+Youtube Link: https://youtu.be/9-4l8oXYfhM
+
 # CepteVar
 
 CepteVar, Flutter ile geliştirilmiş ve verilerini cihaz üzerindeki SQLite
@@ -126,9 +128,9 @@ Temel CRUD sözleşmeleri aşağıdaki soyut DAO sınıflarıyla tanımlanır ve
 Harici SMS veya e-posta servisi kullanılmamaktadır.
 
 | Doğrulama türü | Simülasyon kodu |
-|---|---:|
-| Telefon | `123456` |
-| E-posta | `654321` |
+| -------------- | --------------: |
+| Telefon        |        `123456` |
+| E-posta        |        `654321` |
 
 Yeni kullanıcı telefon doğrulamasından sonra oluşturulur. Kullanıcı kaydıyla
 birlikte e-posta doğrulama kaydı da `email_verifications` tablosuna eklenir.
